@@ -3,9 +3,7 @@
 0x1 is a framework its sits above the IDE and agent harnesses it is what governs and directs.
 For now pluggable and modular will try to keep it that way
 
-0x1.private is using hermes agent for local agents plus cloud agents from many different provider running locally and in the cloud (soon). 
-
- From devin, command-code, cline, kilo, codex to hoplite.sh we maxxing usage
+The public repository describes the foundation. Deployment and implementation details are intentionally omitted.
 
 ## What 0x1 operates on
 
